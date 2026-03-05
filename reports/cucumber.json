@@ -1,0 +1,194 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "user-login;user-signs-up-with-valid-credentials-then-logs-in",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "User signs up with valid credentials then logs in",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 703483334
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "the user navigates to the sign-up page",
+            "match": {
+              "location": "src/steps/signup_steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3780966291
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "the user enters a valid username",
+            "match": {
+              "location": "src/steps/signup_steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 111232250
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "the user enters a valid email address",
+            "match": {
+              "location": "src/steps/signup_steps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6566415
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "the user submits the sign-up form",
+            "match": {
+              "location": "src/steps/signup_steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 403943667
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "the user enters a valid password",
+            "match": {
+              "location": "src/steps/signup_steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92791707
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the user should see a confirmation message",
+            "match": {
+              "location": "src/steps/signup_steps.js:37"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5002004708,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (/Users/gokcesahin/Desktop/playwright-ai-framework/node_modules/@cucumber/cucumber/lib/time.js:64:20)\n    at listOnTimeout (node:internal/timers:581:17)\n    at process.processTimers (node:internal/timers:519:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "the user logs out",
+            "match": {
+              "location": "src/steps/login_steps.js:26"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "src/steps/login_steps.js:5"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "the user enters valid username and password",
+            "match": {
+              "location": "src/steps/login_steps.js:10"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "the user clicks the login button",
+            "match": {
+              "location": "src/steps/login_steps.js:18"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "the user should see a welcome message",
+            "match": {
+              "location": "src/steps/login_steps.js:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "failed",
+              "duration": 1225582,
+              "error_message": "TypeError: this.page.screenshot is not a function\n    at CustomWorld.<anonymous> (/Users/gokcesahin/Desktop/playwright-ai-framework/src/hooks/hooks.js:27:48)"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login",
+            "line": 3
+          },
+          {
+            "name": "@generated",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "user-login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "User Login",
+    "tags": [],
+    "uri": "src/features/login.feature"
+  }
+]

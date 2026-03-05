@@ -1,0 +1,24 @@
+# Node modules
+node_modules/
+
+# Log dosyaları
+*.log
+.idea
+automation.log
+
+# Environment variables
+.env
+
+# Playwright test artifacts
+test-results/
+allure-results/
+allure-report/
+screenshots/
+reports/
+
+# AI generated files (opsiyonel)
+src/features/ai_*.feature
+src/steps/ai_*.js
+
+# OS files
+.DS_Store
